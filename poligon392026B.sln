@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "poligon392026B", "poligon392026B.csproj", "{8EA2D5C1-95C3-4816-BC7A-7880AC36294A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EA2D5C1-95C3-4816-BC7A-7880AC36294A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EA2D5C1-95C3-4816-BC7A-7880AC36294A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EA2D5C1-95C3-4816-BC7A-7880AC36294A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EA2D5C1-95C3-4816-BC7A-7880AC36294A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {637FF859-D8A3-4A24-B0BD-4436DA6E6E21}
+	EndGlobalSection
+EndGlobal
